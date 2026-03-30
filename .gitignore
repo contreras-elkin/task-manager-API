@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Variables de entorno 
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+
+
