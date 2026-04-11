@@ -9,9 +9,9 @@ __pycache__/
 *.pyd
 
 # Entornos virtuales 
-venv/
+venv/ 
 .venv/
-
+ 
 # Archivos locales
 .env
 .env.*
